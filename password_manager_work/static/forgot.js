@@ -1,0 +1,7 @@
+const emailEl=document.getElementById('reset-email'), otpEl=document.getElementById('reset-otp'), statusEl=document.getElementById('reset-status');
+const otpSection=document.getElementById('otp-section'), newSection=document.getElementById('new-password-section');
+function showStatus(s){statusEl.textContent=s;}
+async function post(url,body){const r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const d=await r.json();if(!r.ok)throw new Error(d.message||'Request failed');return d;}
+document.getElementById('send-reset-otp').addEventListener('click',async()=>{try{const d=await post('/api/forgot/send-otp',{email:emailEl.value.trim()});otpSection.hidden=false;showStatus(d.message);}catch(e){showStatus(e.message);}});
+document.getElementById('verify-reset-otp').addEventListener('click',async()=>{try{const d=await post('/api/forgot/verify-otp',{email:emailEl.value.trim(),otp:otpEl.value.trim()});newSection.hidden=false;showStatus(d.message);}catch(e){showStatus(e.message);}});
+document.getElementById('reset-form').addEventListener('submit',async e=>{e.preventDefault();const p=document.getElementById('new-password').value, c=document.getElementById('confirm-password').value;if(p!==c){showStatus('Passwords do not match.');return;}try{const d=await post('/api/forgot/reset',{password:p});showStatus(d.message);setTimeout(()=>window.location.href='/Login',1000);}catch(err){showStatus(err.message);}});

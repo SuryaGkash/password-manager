@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta title="Login" content="Login page for password manager"> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+     <link rel="stylesheet" href="{{ url_for('static', filename='login.css') }}">
+</head>
+<body>
+    <header>
+        <div class="C_head">
+            <h3>login with credentials you are assigned with!!</h3><br>
+            <button style="cursor: pointer;" id="previous">previous</button>
+        </div>
+    </header>
+    <main>
+        <div class="forms">
+            <form>
+                <div class="forms1"><h3>Email: </h3><div id="form1_1"><input type="email"></div></div>
+                <div class="forms2"><h3>Password: </h3><div id="form1_2"><input type="password"></div></div>
+                <div id="formsSubmit"><input type="submit"></div>
+            </form>
+        </div>
+    </main>
+    <footer>
+        <div class="foot">
+            <div><button id="forget">forget password</button></div>
+            <div><h3>Created by GSP</h3></div>
+        </div>
+    </footer>
+    <script src="{{ url_for('static', filename='login.js') }}"></script>
+</body>

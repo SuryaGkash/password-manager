@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta title="Sign Up" content="sign up page for password manager"> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+     <link rel="stylesheet" href="{{ url_for('static', filename='Signup.css') }}">
+</head>
+<body>
+    <header>
+        <div id="B_Prev">
+            <button class="B_buttons" id="B_but0">previous</button>
+        </div>
+        
+    </header>
+    <main>
+        <div id="B_signinform1">
+            <div id="B_header">
+            <h1 id="B_header1">Sign up to Password Manager</h1>
+            </div>
+
+                <div class="B_signinForm">
+                <form>
+                    <section class="B_visibility">
+                        <div id="B_name">
+                            <h5 style="cursor: default; margin: 0;">Enter Full Name: </h5>
+                            <input id="B_Name" placeholder="Enter full name">
+                        </div>
+                        <div class="B_AgeGender">
+                            <div id="B_age">
+                                <h5>AGE: </h5>
+                                <input type="number" min="18" max="150" placeholder="18" id="B_age1">
+                            </div>
+                            <div id="B_Gender">
+                                <h5>Gender: </h5>
+                                <div><input type="radio" name="Gender" value="Male"> Male</div>
+                                <div><input type="radio" name="Gender" value="Female"> Female</div>       
+                            </div>
+                        </div>
+                        <div class="B_Email">
+                            <div id="B_enterEmail">
+                                <h5>Email: </h5>
+                                <input type="email" placeholder="Enter email" id="B_email">
+                                <button type="button" class="B_buttons" id="B_but1"> Re-send Code</button>
+                            </div>
+                            <div id="B_verifyEmail">
+                                <h5>Enter OTP: </h5>
+                                <div class="otp-container">
+                                    <input type="text" placeholder="X" maxlength="1" class="otp-input" id="o1">
+                                    <input type="text" placeholder="X" maxlength="1" class="otp-input" id="o2">
+                                    <input type="text" placeholder="X" maxlength="1" class="otp-input" id="o3">
+                                    <input type="text" placeholder="X" maxlength="1" class="otp-input" id="o4">
+                                </div>
+                                <button class="B_buttons" id="B_but2"> verify Email</button>
+                            </div>
+                        </div>
+                        </section>
+
+                    <div class="B_visibility">
+                        <div id="phonenumber">
+                            <h5>Enter Phone Number:</h5>
+                            <input type="tel"  inputmode="numeric" placeholder="Enter phone number" pattern="[0-9]{10}" maxlength="10" required>
+                        </div>
+                        <div class="password">
+                            <div id="B_Enter">
+                                <h5>Enter password:</h5>
+                                <input type="password" placeholder="Enter strong password" pattern="(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{8,}" title="Minimum 8 characters, at least one letter and one number" required>
+                            </div>
+                            <div id="B_Reenter">
+                                <h5>Re enter Password: </h5>
+                                <input type="password" placeholder="Enter strong password" pattern="(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{8,}" title="Minimum 8 characters, at least one letter and one number" required>
+                            </div>
+                        </div>
+                        <div id="Register">
+                                <button class="B_buttons" id="B_but3">Sign up</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+        
+    </main>
+    <footer></footer>
+    <script src="{{ url_for('static', filename='Signup.js') }}"></script>
+</body>
+</html>

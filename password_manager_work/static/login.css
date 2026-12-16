@@ -1,0 +1,112 @@
+:root {
+  --bg: #0D1117;
+  --surface: #161B22;
+  --primary: #58A6FF;
+  --secondary: #2EA043;
+  --accent: #A371F7;
+  --maintext: #C9D1D9;
+  --mutedtext: #8B949E;
+  --border: #30363D;
+  --error: #F85149;
+} /*variables*/
+@media (max-width: 768px) {
+    /* Phones */
+ }
+
+@media (min-width: 769px) { 
+/*PC*/
+
+
+}
+
+/*common*/
+html, body {
+  height: 100%;
+  margin: 0px;
+   
+}
+
+body {
+  min-height: 100vh; 
+  min-height: 100dvh; 
+}
+
+body{
+background-color: var(--bg);
+font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+color: var(--maintext);
+display: flex;
+flex-direction: column;
+justify-content: space-evenly;
+
+}
+
+.forms{
+    border: 2px solid var(--border);
+    width: fit-content;
+    padding:20px;
+    border-radius:10px;
+}
+main{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:center;
+}
+
+button{
+    background:none;
+    text-decoration: underline;
+    color: var(--maintext);
+    border: 0px solid var(--maintext);
+    padding: 4px;
+    font-size: x-small;
+}
+.C_head{
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center
+
+}
+
+.forms1 , .forms2{
+display:flex;
+flex-direction:row;
+justify-content:center;
+align-items:center
+}
+
+
+
+input::placeholder{
+    color: var(--surface);
+    font-family: Arial, Helvetica, sans-serif;
+}
+input{
+    border-radius: 15px;
+    background-color: var(--primary);
+    text-align: center;
+    border: 2px solid var(--maintext);
+}
+
+#form1_1,#form1_2{
+    padding-left:20px;
+    margin-left:30px;
+}
+
+#formsSubmit{
+display:flex;
+flex-direction:row;
+    align-items:center;
+justify-content:center;
+
+}
+
+.foot{
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center
+}

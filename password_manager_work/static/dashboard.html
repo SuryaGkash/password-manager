@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta title="Login" content="Login page for password manager"> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+     <link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}">
+</head>
+<body>
+
+<header>
+    <div class="main_head">
+        <div class="top_section"><h1>PASSWORD MANAGER</h1></div>
+        <div class="profile_section">
+            <section>
+                <h5>- Name: sunny<br>
+                    - Age: 23<br>
+                    - Gender: Male<br>
+                    - Email: johndoe@gmail.com<br>
+                    - Phone: 9827373920</h5>
+                <button>Update Details or Password</button>
+                <button>delete account</button>
+            </section>
+        </div>
+    </div>
+</header>
+
+<main>
+<div>
+    <div id="save_but">
+        <button id="save_but1">SAVE A PASSWORD +</button>
+    </div>
+    <div id="table">
+        <table class="password-table">
+            <thead>
+                <tr>
+                    <th>App Name</th>
+                    <th>Username</th>
+                    <th>Password</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                {% for account in accounts %}
+                <tr>
+                    <td>{{ account.app_name }}</td>
+                    <td>{{ account.username }}</td>
+                    <td>{{ account.password }}</td>
+
+                    <td>
+                        <button class="edit-btn">Edit</button>
+                        <button class="delete-btn">Delete</button>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+</main>
+
+<footer>
+    <h3>your passwords are safe with us</h3>
+</footer>
+</body>

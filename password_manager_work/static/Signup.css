@@ -1,0 +1,250 @@
+/*Sign in  page*/
+
+:root {
+  --bg: #0D1117;
+  --surface: #161B22;
+  --primary: #58A6FF;
+  --secondary: #2EA043;
+  --accent: #A371F7;
+  --maintext: #C9D1D9;
+  --mutedtext: #8B949E;
+  --border: #30363D;
+  --error: #F85149;
+} /*variables*/
+@media (max-width: 768px) {
+    /* Phones */
+ }
+
+@media (min-width: 769px) { 
+/*PC*/
+
+
+}
+
+/*common*/
+html, body {
+  height: 100%;
+  margin: 0px;
+   
+}
+
+body {
+  min-height: 100vh; 
+  min-height: 100dvh; 
+}
+
+body{
+background-color: var(--bg);
+font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+
+display: flex;
+flex-direction: column;
+justify-content: space-evenly;
+
+}
+
+.B_signinForm{
+    color: var(--maintext);
+    border: 2px solid var(--mutedtext);
+    margin-left: 20%;
+    margin-right: 20%;
+    display: flex;
+    flex-direction: column;
+    padding: 8px;
+    background-color: var(--surface);
+    border-radius: 15px;
+    border: 2px solid var(--maintext);
+}
+
+#B_name{
+     /* border: 2px solid red; */
+     display: flex;
+     flex-direction: row;
+     justify-content: center;
+     height: fit-content;
+}
+
+#B_Name{
+    margin-left: 8px;
+}
+
+#B_Name{
+    border-radius: 15px;
+    background-color: var(--primary);
+    text-align: center;
+    border: 2px solid var(--maintext);
+    width: 60%;
+}
+input::placeholder{
+    color: var(--surface);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h5{
+    margin: 0;
+    cursor: default;
+}
+
+.B_AgeGender{
+    margin: 2px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+#B_age{
+    /* border: 2px solid red; */
+    width: fit-content;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin:2px;
+}
+#B_age1{
+    margin: 4px;
+    width: 39px;
+    background-color: var(--primary);
+    text-align: center;
+    border-radius: 15px;
+}
+
+#B_Gender{
+     /* border: 2px solid red; */
+     display: flex;
+     flex-direction: row;
+     justify-content: space-around;
+     align-items: center;
+     margin: 2px;
+}
+
+input{
+    border-radius: 15px;
+    background-color: var(--primary);
+    text-align: center;
+    border: 2px solid var(--maintext);
+}
+
+#B_email{
+    width:40%;
+    margin: 3px;
+}
+#B_enterEmail{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+
+.otp-container {
+  display: flex;
+  gap: 10px;
+}
+
+.otp-input {
+  width: 40px;
+  height: 25px;
+  text-align: center;
+  font-size: 20px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+}
+
+#B_verifyEmail{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 3px;
+}
+
+#phonenumber{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 6px;
+}
+
+#B_Enter{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+#B_Reenter{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#password{
+    margin-bottom: 5px;
+}
+
+#Register{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin:10px;
+}
+
+.B_buttons{
+    background:none;
+    text-decoration: underline;
+    color: var(--maintext);
+    border: 0px solid var(--maintext);
+    padding: 4px;
+    font-size: x-small;
+}
+#B_but3{
+    text-decoration: none;
+    background-color: var(--surface);
+    border: 2px solid var(--maintext);
+    border-radius: 7px;
+}
+
+#B_but3:hover{
+    color: var(--surface);
+    background-color: var(--mutedtext);
+    border: 2px solid var(--accent);
+    border-radius: 7px;
+    cursor: pointer;
+    transition-timing-function: linear;
+}
+
+
+.B_buttons:hover{
+    color: var(--surface);
+    background-color: var(--mutedtext);
+    border: 2px solid var(--accent);
+    border-radius: 7px;
+    cursor: pointer;
+    transition-timing-function: linear;
+}
+
+#B_Prev{
+    margin-left: 15%;
+    width:fit-content;
+}
+
+#B_header{
+    margin-left: 20%;
+    margin-right: 20%;
+    color: var(--maintext);
+    
+    margin-bottom: 18px;
+
+}
+
+#B_header1{
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+#B_but0{
+    font-size:small;
+}

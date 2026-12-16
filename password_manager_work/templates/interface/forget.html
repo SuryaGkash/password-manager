@@ -1,0 +1,6 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Reset password</title><link rel="stylesheet" href="{{ url_for('static', filename='login.css') }}"></head>
+<body><main class="reset-card"><h1>Reset your password</h1><p>We'll email you a one-time code. It expires in five minutes.</p>
+<form id="reset-form"><label>Email address<input id="reset-email" type="email" required autocomplete="email"></label><button id="send-reset-otp" type="button">Send OTP</button>
+<div id="otp-section" hidden><label>4-digit OTP<input id="reset-otp" inputmode="numeric" maxlength="4" pattern="[0-9]{4}"></label><button id="verify-reset-otp" type="button">Verify OTP</button></div>
+<div id="new-password-section" hidden><label>New password<input id="new-password" type="password" required minlength="8" autocomplete="new-password"></label><label>Confirm new password<input id="confirm-password" type="password" required minlength="8" autocomplete="new-password"></label><button type="submit">Reset password</button></div>
+<p id="reset-status" role="status" aria-live="polite"></p></form><p><a href="/Login">Back to login</a></p></main><script src="{{ url_for('static', filename='forgot.js') }}" defer></script></body></html>

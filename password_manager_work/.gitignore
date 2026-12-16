@@ -1,0 +1,19 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+VirtualEnvironment/
+
+# Tooling
+.vercel/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
